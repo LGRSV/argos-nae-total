@@ -94,3 +94,5 @@ body:has(#busca:not([hidden])) #esq{z-index:6}
 /* visão das queimadas */
 .qv th,.qv td{padding:8px 3px;font-size:13.5px}.qv th{line-height:1.2;vertical-align:bottom}.qv button,.qv a{font:600 13.5px var(--fm);color:var(--ac);padding:0;text-decoration:none}[data-qd],[data-qy]{padding:0 4px;font-size:14px;line-height:1.15}
 .verq{display:block;padding:8px;font-weight:700;color:var(--ac);text-decoration:none}
+/* filtro por causa */
+.cau{display:grid;gap:4px;padding:6px 8px 4px;max-width:300px}.cau select{width:100%;min-height:38px;padding:0 8px;font:600 14px var(--f);color:var(--fg);background:#0c0f11;border:1px solid #58636b;border-radius:9px;text-overflow:ellipsis}

@@ -7,8 +7,8 @@
 <div class="f"><button id="mt" aria-pressed="true">Por trecho</button><button id="mo" aria-pressed="false">Por obra</button><select id="fa" aria-label="Ano"><option value="">Todos os anos</option></select><select id="fc" aria-label="Classe"><option value="">T1, T2 e T3</option><option>T1</option><option>T2</option><option>T3</option></select><select id="fr" aria-label="Polo"><option value="">Todos os polos</option></select><input id="fq" aria-label="Buscar" placeholder="Alimentador, trecho, obra ou OS"><button id="xl">Baixar Excel</button><a href="../">Voltar ao mapa</a></div>
 <div class="t"><table><thead><tr></tr></thead><tbody><tr><td class="e">Carregando…</td></tr></tbody></table></div><button id="mais" hidden>Mostrar mais</button></main>
 <script type="module">
-import {planilha, baixa} from '../xlsx.js?v=12290930';
-const $ = i => document.getElementById(i), nf = (x, c = 0) => x.toLocaleString('pt-BR', {minimumFractionDigits: c, maximumFractionDigits: c}), d8 = s => s.split('-').reverse().join('/'), D = await (await fetch('dados.json?v=12290930')).json(), so = v => v.reduce((a, b) => a + b, 0);
+import {planilha, baixa} from '../xlsx.js?v=12311347';
+const $ = i => document.getElementById(i), nf = (x, c = 0) => x.toLocaleString('pt-BR', {minimumFractionDigits: c, maximumFractionDigits: c}), d8 = s => s.split('-').reverse().join('/'), D = await (await fetch('dados.json?v=12311347')).json(), so = v => v.reduce((a, b) => a + b, 0);
 // colunas: nome, tipo (t texto, w texto longo, n inteiro, r reais, k km, d data)
 const H = {tr: [['Alimentador', 't'], ['Trecho', 't'], ['Classe', 't'], ['Polo', 't'], ['R$ de faixa', 'r'], ['Clientes a jusante', 'n'], ['R$ por cliente', 'r'], ['Km limpos', 'k'], ['Obras', 'n'], ['Última limpeza', 'd']],
   ob: [['Obra', 't'], ['Alimentador', 't'], ['Trechos', 'w'], ['OS de faixa', 'w'], ['Última medição', 'd'], ['Polo', 't'], ['R$ medido', 'r'], ['Clientes a jusante', 'n'], ['R$ por cliente', 'r'], ['Km limpos', 'k']]};
